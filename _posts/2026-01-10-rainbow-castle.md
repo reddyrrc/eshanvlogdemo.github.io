@@ -1,0 +1,12 @@
+---
+layout: post
+title: "Rainbow Castle"
+category: art
+---
+
+![Rainbow Castle](/images/art/rainbow-castle.jpg)
+
+Age: 6  
+Medium: Crayons & markers  
+
+{% include comments.html %}
