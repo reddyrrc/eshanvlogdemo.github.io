@@ -1,3 +1,16 @@
 title: Kids Art & LEGO Gallery
 description: A public gallery of kids artwork and LEGO creations
 theme: minima
+
+baseurl: "/eshanvlogdemo.github.io"   # name of your repository
+url: "https://reddyrrc.github.io"
+
+collections:
+  art:
+    output: true
+  lego:
+    output: true
+
+header_pages:
+  - art.md
+  - lego.md
