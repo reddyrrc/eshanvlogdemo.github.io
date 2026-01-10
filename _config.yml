@@ -1,0 +1,17 @@
+title: Kids Art & Creations
+description: Artwork, LEGO builds, and creative fun
+author:
+  name: Our Family
+
+# Use remote theme (required for GitHub Pages)
+remote_theme: "mmistakes/minimal-mistakes"
+
+# GitHub Pages supported plugins only
+plugins:
+  - jekyll-feed
+  - jekyll-include-cache
+
+minimal_mistakes_skin: "sunrise"
+
+include:
+  - _pages
