@@ -4,7 +4,7 @@ title: "LEGO Space Rocket"
 category: lego
 ---
 
-![Space Rocket](/images/lego/space-rocket.jpg)
+![Space Rocket](/images/lego/space-rocket.png)
 
 Built with LEGO 🚀  
 
